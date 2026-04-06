@@ -1,0 +1,48 @@
+@use 'fonts';
+
+.nav__container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color:#5474FD;
+
+}
+
+
+.nav__logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px 10px 20px;
+    margin:10px 20px 10px 20px;
+    font-family: fonts.$font-primary;
+    font-size: 24px;
+}
+
+.nav__list{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+
+.nav__list a{
+    text-decoration:none;
+    color:white;
+    font-family: fonts.$font-secondary;
+    padding: 10px ;
+
+}
+
+.icon{
+    display: none;
+    cursor: pointer;
+    color: white;
+    margin: 10px;
+}
+
+.nav__list a:hover{
+    color:purple;
+}

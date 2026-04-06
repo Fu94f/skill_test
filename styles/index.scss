@@ -1,7 +1,17 @@
-    @use 'fonts';
-    @import 'variables';
-    @import 'mediaqueries';
-    @import 'header';
-    @import 'navbar';
-    @import 'buttons';
-    @import 'compatibility';
+@use 'fonts';
+@import 'variables';
+
+@import 'header';
+@import 'navbar';
+@import 'buttons';
+@import 'compatibility';
+@import 'mediaqueries';
+
+body{
+    max-width:1770px;
+    min-height: 100vh;
+    margin: 0 auto;
+    box-sizing: border-box;
+    
+}
+
