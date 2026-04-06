@@ -10,6 +10,10 @@
 
 }
 
+.btn:hover{
+    color: fonts.$color-hover;
+}
+
 .btn-search{
     max-width:150px;
     min-height: 63px;
@@ -23,12 +27,15 @@
     margin-left: 5px;
 }
 
- .btn-secondary{
-        max-width: 228px;
-        font-size: 16px;
-        line-height: 26px;
-        letter-spacing: 1.2px;
-        padding: 10px 20px;
-        margin-top: 20px;
+.btn-secondary{
+    max-width: 228px;
+    min-height:63px;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 1.2px;
+    padding: 10px 20px;
+    margin-top: 20px;
 
-    }
+}
+
+ 

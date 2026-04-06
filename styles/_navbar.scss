@@ -1,36 +1,40 @@
 @use 'fonts';
+@import 'compatibility';
+
+
+
 
 .nav__container{
     width: 100%;
-    display: flex;
-    justify-content: center;
-    background-color:#5474FD;
-
+    @include flex(row,center, center);
+    background-color:fonts.$primary-blue;
 }
 
 
 .nav__logo{
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    @include flex(row,center, center);
     padding: 10px 20px 10px 20px;
     margin:10px 20px 10px 20px;
+
+}
+
+.nav__logo h2{
     font-family: fonts.$font-primary;
+    color: fonts.$white;
     font-size: 24px;
+    line-height: 26px;
+    letter-spacing: 2.4px;
 }
 
 .nav__list{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
+    @include flex(row,center, center);
     gap: 15px;
     list-style: none;
 }
 
 .nav__list a{
     text-decoration:none;
-    color:white;
+    color:fonts.$white;
     font-family: fonts.$font-secondary;
     padding: 10px ;
 
@@ -39,10 +43,10 @@
 .icon{
     display: none;
     cursor: pointer;
-    color: white;
+    color:fonts.$white;
     margin: 10px;
 }
 
 .nav__list a:hover{
-    color:purple;
+    color:fonts.$color-hover;
 }

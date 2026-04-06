@@ -1,5 +1,5 @@
 @use 'fonts';
-@import 'variables';
+
 
 @import 'header';
 @import 'navbar';
@@ -21,3 +21,152 @@ body{
 }
 
 
+/*
+/*.nav__container{
+    width: 100%;
+    @include flex(row,center, center);
+    background-color:fonts.$primary-blue;
+}
+
+
+.nav__logo{
+    @include flex(row,center, center);
+    padding: 10px 20px 10px 20px;
+    margin:10px 20px 10px 20px;
+
+}
+
+.nav__logo h2{
+    font-family: fonts.$font-primary;
+    color: fonts.$white;
+    font-size: 24px;
+    line-height: 26px;
+    letter-spacing: 2.4px;
+}
+
+.nav__list{
+    @include flex(row,center, center);
+    gap: 15px;
+    list-style: none;
+}
+
+.nav__list a{
+    text-decoration:none;
+    color:fonts.$white;
+    font-family: fonts.$font-secondary;
+    padding: 10px ;
+
+}
+
+.icon{
+    display: none;
+    cursor: pointer;
+    color:fonts.$white;
+    margin: 10px;
+}
+
+.nav__list a:hover{
+    color:fonts.$color-hover;
+
+
+
+
+    header{
+    min-height: 100vh;
+    width: 100%;
+    background-image: url(/images/image\ 1.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    @include flex;
+}
+
+.header__content{
+    width: 100%;
+    min-height: 100vh;
+    @include flex;
+    @include flex(column, space-between);
+   
+}
+
+.header__text-section{
+    width: 100%;
+    height: 100%;
+    @include flex(column, center, center);
+ 
+}
+
+.header__navbar{
+    width: 80%;
+    @include flex(row,space-between,center);
+    padding: 20px;
+}
+
+.header__maintitle{
+    font-family:fonts.$font-primary;
+    color: fonts.$white;
+    text-align: center;
+}
+
+h1{
+    font-size: fonts.$fs-h1;
+    line-height: 26px;
+    letter-spacing: 4.8px;
+    font-weight: bold;
+    margin-bottom: 0;
+ }
+
+p{
+    font-size: 22px;
+    line-height: 26px;
+    letter-spacing: 6.82px;
+    font-weight:fonts.$fw-light;
+    margin-top: 0;
+}
+
+
+
+.header__form{ 
+    max-width: 653px;
+    width: 90%;
+    @include flex(row, flex-start, center);
+    padding: 2px;
+    background-color:fonts.$white;
+    @include box-sizing;
+    margin: 0 auto;
+
+}
+
+.form__search{
+    width: 100%;
+    @include flex(row, center, center); 
+}
+
+.input{
+    width: 100%;
+    outline: none;
+    font-family:fonts.$font-primary;
+    font-size: 14px;
+    letter-spacing: 2.8px;
+    line-height: 26px;
+    color:fonts.$gray;
+    text-align: center;
+    border: none;
+  
+}
+
+.input{
+    cursor:text;
+}
+
+.header__scroll{
+    max-height:200px;
+    height: 100%;
+    @include flex(column, flex-end, center);
+    font-family:fonts.$font-primary;
+    color: fonts.$white;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2.8px;
+}
+}*/

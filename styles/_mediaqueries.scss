@@ -1,18 +1,13 @@
 @use'fonts';
+@import'compatibility';
 
 
 @media  screen  and (max-width:700px){
 
-    .nav__list{
-       display: none;
-       flex-direction: column;
-       width: 100%;
-       padding-top: 10px;
-    }
+ // header
 
     .header__navbar{
        position:relative;
-
     }
 
     .icon{
@@ -25,37 +20,54 @@
     }
 
     .header__navbar.responsive .nav__list{
-        display: flex;
-        flex-direction: column;
+        @include flex(column, flex-start, flex-start);   
         position: absolute;
         bottom: 100%;
-        left: 0;
-        width: 100%;
-        align-items: flex-start;
-        background-color: fonts.$primary-blue;
+        left: 0; 
+        width: 100vw; 
         margin: 0;
+        padding: 0; 
+        background-color: rgba(84, 116, 253, 0.5);
+        
     
+    }
+
+// navbar
+
+    .nav__list{
+        @include flex(column); 
+        display: none;   
+        width: 100%;
+        padding-top: 10px;
     }
     
     .nav__list a{
-        align-items: flex-start;
+        @include flex(row, flex-start, flex-start);
+        margin-left: 10px;
     }
+
+    .nav__list a:hover{
+        color:fonts.$color-hover;
+    }
+
+//section why
 
     .section__why{
-        flex-direction: column;
-        align-items: center;
+        @include flex(column, flex-start, center);  
+
     }
 
 
-    //section how
+//section how
 
     .container{
-        flex-direction: column;
-        align-items: center;
+        @include flex(column, flex-start, center);  
         max-width: 90%;
+        width: 100%;
         background-image: none;
         background-color: fonts.$dark-gray;
     }
+
     .box{
         width: 100%;
     }
@@ -72,17 +84,20 @@
 
 
 @media  screen  and (max-width:650px){
+
+  //section why
+
     .section__why{
         padding: 20px;
     }
 
     .section__why .card{
-        justify-content: center;
+        @include flex(column, center);  
+     
     }
 
     .section__why .pictures{
-        flex-direction: column;
-
+        @include flex(column); 
         gap: 10px;
     }
     
@@ -91,23 +106,26 @@
     }
 
  //section how
+
    .box p {
         font-size: 20px;
         text-align: center;
     }
 
-     .svg-icon{
+    .svg-icon{
         max-width: 50px;
         max-height: 50px;
     }
 
-}
 
-@media  screen  and (max-width:650px){
-   .container__bottom{
-    flex-wrap: wrap;
-    margin: 10px;
-    align-items: center;
+ //section tourists
+
+    .container__bottom{
+      @include flex(column,flex-start, center, wrap);  
+      margin: 10px;
    }
 
+
+
 }
+

@@ -1,0 +1,31 @@
+
+// Flex
+
+@mixin flex($direction: row, $justify: flex-start, $align: stretch, $wrap: nowrap) {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  
+    -webkit-box-orient: $direction;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: $direction;
+    flex-direction: $direction;
+
+    -webkit-box-pack: $justify;
+    -ms-flex-pack: $justify;
+    justify-content: $justify;
+
+    -webkit-box-align: $align;
+    -ms-flex-align: $align;
+    align-items: $align;
+
+    -ms-flex-wrap: $wrap;
+    flex-wrap: $wrap;
+}
+
+//box sizing
+
+@mixin box-sizing {
+  -webkit-box-sizing: border-box;  
+  box-sizing: border-box;         
+}

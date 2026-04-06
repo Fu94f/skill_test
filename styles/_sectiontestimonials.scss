@@ -4,10 +4,8 @@
     max-width: 1770px;
     height: 100vh;
     width: 100%;
-    display: flex;
+    @include flex;
     
-   
-
 }
 
 .section__testimonials-top{
@@ -21,17 +19,13 @@
 }
 
 .row{
-    display: flex;
-    justify-content: flex-start;
-    align-items: flex-end;
+    @include flex(row, flex-start, flex-end);
     margin: 30px;
 
 }
 
 .row__bottom{
-    display: flex;
-    justify-content: flex-end;
-    align-items: flex-end;
+    @include flex(row, flex-end, flex-end);
     width: 100%;
     margin: 30px;
 
@@ -73,9 +67,5 @@
         margin:10px;
     }
 
-    .btn{
-        max-width:228px;
-        min-height: 63px;
-        margin-top: 20px;
-    }
+   
 }
