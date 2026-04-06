@@ -1,1 +1,76 @@
 @use'fonts';
+
+.footer {
+    max-width: 1770px;
+    width: 100%;
+    background:fonts.$dark-gray;
+    padding: 30px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.footer__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: fonts.$white;
+    
+}
+
+.footer__icons{
+    display: flex;
+    align-self: center;
+    justify-content: center;
+}
+
+.footer__logo {
+  font-size: 24px;
+  line-height: 26px;
+  letter-spacing: 3.36px;
+  margin-bottom:0;
+  font-family:fonts.$font-primary;
+  color: fonts.$white;
+  
+}
+
+.footer__text {
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing:1.6px;
+  font-weight:lighter;
+  margin-top:10px;
+  font-family: fonts.$font-secondary;
+    
+}
+
+.footer__list{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.footer__list a{
+   text-decoration: none;
+   color: fonts.$white;
+}
+
+.icon__blue{
+    color: #5474FD;
+}
+
+.icon__blue:hover{
+    color:purple;
+
+}
+
+.footer__icons a:hover{
+  color:purple;
+}
+
+
