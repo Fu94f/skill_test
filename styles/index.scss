@@ -5,6 +5,10 @@
 @import 'navbar';
 @import 'buttons';
 @import 'sectionwhy';
+@import 'sectionhow';
+@import 'sectiontestimonials';
+@import 'sectiontourist';
+@import 'footer';
 @import 'compatibility';
 @import 'mediaqueries';
 
@@ -13,10 +17,7 @@ body{
     min-height: 100vh;
     margin: 0 auto;
     box-sizing: border-box;
-    
+    background-color: fonts.$dark-gray;
 }
 
-.section{
-    padding:20px;
-    margin: 20px;
-}
+

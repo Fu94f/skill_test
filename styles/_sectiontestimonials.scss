@@ -1,0 +1,81 @@
+@use 'fonts';
+
+.section__testimonials{
+    max-width: 1770px;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    
+   
+
+}
+
+.section__testimonials-top{
+    background-image: url(/images/Rectangle\ 414\ 45.svg);
+    background-size: cover;
+}
+
+.section__testimonials-bottom{
+    background-image: url(/images/Rectangle\ bottom.svg);
+    background-size: cover;
+}
+
+.row{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    margin: 30px;
+
+}
+
+.row__bottom{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: 100%;
+    margin: 30px;
+
+}
+
+.row__card{
+    max-width:543px;
+    min-height: 374px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    background:rgba(51, 51, 51, 0.8);   
+    border: fonts.$dark-gray;
+    color: fonts.$white;
+
+    .subtitle{
+        font-family: fonts.$font-secondary;
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: 1.5px;
+        margin:10px;
+
+    }
+
+    h3{
+        font-family: fonts.$font-primary;
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing:0;
+        margin: 0 10px 10px;
+    }
+
+    p{
+        font-family: fonts.$font-primary;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing:0;
+        margin:10px;
+    }
+
+    .btn{
+        max-width:228px;
+        min-height: 63px;
+        margin-top: 20px;
+    }
+}

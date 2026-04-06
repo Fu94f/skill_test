@@ -40,5 +40,41 @@
     .nav__list a{
         align-items: flex-start;
     }
+
+    .section__why{
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
+@media  screen  and (max-width:650px){
+    .section__why{
+        padding: 20px;
+    }
+
+    .section__why .card{
+        justify-content: center;
+    }
+
+    .section__why .pictures{
+        flex-direction: column;
+
+        gap: 10px;
+    }
+    
+    .section__why .pictures img{
+        width: 100%;
+    }
+
+
+
+}
+
+@media  screen  and (max-width:650px){
+   .container__bottom{
+    flex-wrap: wrap;
+    margin: 10px;
+    align-items: center;
+   }
+
+}

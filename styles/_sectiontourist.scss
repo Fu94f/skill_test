@@ -1,0 +1,78 @@
+@use 'fonts';
+
+.section__tourist{
+    min-height: 100vh;
+    width: 100%;
+    background-image: url(/images/Rectangle41.svg);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: fonts.$white;
+    
+    
+}
+
+.container__title{
+    font-family: fonts.$font-secondary;
+    font-weight: lighter;
+    font-style: normal;
+    font-size: 36px;
+    line-height: 26px;
+    letter-spacing:0;
+    
+}
+
+.container__bottom{
+    max-width: 1050px;
+    width: 100%;
+    background-color:fonts.$dark-gray;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+
+
+    img{
+        height: 100%;
+        width: 100%;
+        
+    }
+
+    
+   h5{
+    font-family: fonts.$font-primary;
+        font-size: 20px;
+        line-height: 26px;
+        font-weight: 400;
+        letter-spacing:0;
+        margin-bottom: 0;
+        text-align: start;
+    }
+
+    .container__text{
+        width:100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+  
+    }
+
+    .container__text p{
+        font-family: fonts.$font-primary;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing:0;
+        
+    }
+
+    p .icon-quote{
+        font-size: 25px;
+        color: fonts.$primary-blue;
+    }
+    
+
+}
