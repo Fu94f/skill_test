@@ -4,6 +4,7 @@
 @import 'header';
 @import 'navbar';
 @import 'buttons';
+@import 'sectionwhy';
 @import 'compatibility';
 @import 'mediaqueries';
 
@@ -15,3 +16,7 @@ body{
     
 }
 
+.section{
+    padding:20px;
+    margin: 20px;
+}
